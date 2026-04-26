@@ -4,7 +4,7 @@ Proyecto base para probar:
 
 GitLab → GitHub → Railway
 
-## Ejecutar localmente
+## Ejecutar localmente si sera
 
 ```bash
 npm install
